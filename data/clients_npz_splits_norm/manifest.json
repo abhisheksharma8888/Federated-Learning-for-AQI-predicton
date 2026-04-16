@@ -1,0 +1,121 @@
+[
+  {
+    "input_file": "1 april.csv",
+    "out_file": "client_0.npz",
+    "train_samples": 15,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "21 april.csv",
+    "out_file": "client_1.npz",
+    "train_samples": 15,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "22 april.csv",
+    "out_file": "client_2.npz",
+    "train_samples": 15,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "23 april.csv",
+    "out_file": "client_3.npz",
+    "train_samples": 8,
+    "test_samples": 2,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "30 march.csv",
+    "out_file": "client_4.npz",
+    "train_samples": 15,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "31 march.csv",
+    "out_file": "client_5.npz",
+    "train_samples": 14,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  },
+  {
+    "input_file": "6april.csv",
+    "out_file": "client_6.npz",
+    "train_samples": 15,
+    "test_samples": 4,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise"
+    ]
+  }
+]

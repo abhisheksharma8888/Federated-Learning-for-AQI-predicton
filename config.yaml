@@ -1,0 +1,13 @@
+seed: 42
+num_clients: 8
+clients_per_round: 4
+rounds: 8
+local_epochs: 1
+batch_size: 32
+lr: 0.001
+sparsify_percent: 0.05
+seq_len: 24
+n_series_per_client: 300
+device: cpu
+use_real: false
+real_data_folder: data/clients_npz

@@ -1,0 +1,44 @@
+[
+  {
+    "csv": "1 april.csv",
+    "out": "client_0.npz",
+    "train": 2267,
+    "test": 567
+  },
+  {
+    "csv": "21 april.csv",
+    "out": "client_1.npz",
+    "train": 2257,
+    "test": 565
+  },
+  {
+    "csv": "22 april.csv",
+    "out": "client_2.npz",
+    "train": 2264,
+    "test": 567
+  },
+  {
+    "csv": "23 april.csv",
+    "out": "client_3.npz",
+    "train": 1493,
+    "test": 374
+  },
+  {
+    "csv": "30 march.csv",
+    "out": "client_4.npz",
+    "train": 2264,
+    "test": 566
+  },
+  {
+    "csv": "31 march.csv",
+    "out": "client_5.npz",
+    "train": 2272,
+    "test": 569
+  },
+  {
+    "csv": "6april.csv",
+    "out": "client_6.npz",
+    "train": 2264,
+    "test": 566
+  }
+]

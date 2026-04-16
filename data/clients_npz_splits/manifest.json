@@ -1,0 +1,128 @@
+[
+  {
+    "input_file": "1 april.csv",
+    "out_file": "client_0.npz",
+    "train": 2267,
+    "test": 567,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "21 april.csv",
+    "out_file": "client_1.npz",
+    "train": 2257,
+    "test": 565,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "22 april.csv",
+    "out_file": "client_2.npz",
+    "train": 2264,
+    "test": 567,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "23 april.csv",
+    "out_file": "client_3.npz",
+    "train": 1493,
+    "test": 374,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "30 march.csv",
+    "out_file": "client_4.npz",
+    "train": 2264,
+    "test": 566,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "31 march.csv",
+    "out_file": "client_5.npz",
+    "train": 2272,
+    "test": 569,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  },
+  {
+    "input_file": "6april.csv",
+    "out_file": "client_6.npz",
+    "train": 2264,
+    "test": 566,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity",
+      "co",
+      "no2",
+      "ozone",
+      "so2",
+      "noise",
+      "aqi"
+    ]
+  }
+]

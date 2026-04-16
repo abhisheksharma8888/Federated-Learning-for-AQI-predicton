@@ -1,0 +1,90 @@
+[
+  {
+    "input_file": "1 april.csv",
+    "out_file": "client_0.npz",
+    "n_samples": 1,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "21 april.csv",
+    "out_file": "client_1.npz",
+    "n_samples": 1,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "22 april.csv",
+    "out_file": "client_2.npz",
+    "n_samples": 1,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "23 april.csv",
+    "out_file": "client_3.npz",
+    "n_samples": 0,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "25 april.csv",
+    "out_file": "client_4.npz",
+    "n_samples": 0,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "30 march.csv",
+    "out_file": "client_5.npz",
+    "n_samples": 1,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "31 march.csv",
+    "out_file": "client_6.npz",
+    "n_samples": 0,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  },
+  {
+    "input_file": "6april.csv",
+    "out_file": "client_7.npz",
+    "n_samples": 1,
+    "features": [
+      "pm2_5",
+      "pm10",
+      "temperature",
+      "humidity"
+    ]
+  }
+]

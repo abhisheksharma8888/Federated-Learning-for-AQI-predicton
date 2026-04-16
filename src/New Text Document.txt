@@ -1,0 +1,24 @@
+"""
+Real dataset loader for federated training.
+Expects per-client .npz files in a folder (X, Y saved).
+"""
+
+import os
+import numpy as np
+from glob import glob
+
+def load_clients_npz(folder="data/clients_npz"):
+    files = sorted(glob(os.path.join(folder, "client_*.npz")))
+    clients = []
+    for f in files:
+        d = np.load(f, allow_pickle=True)
+        X = d['X']
+        Y = d['Y']
+        # If there are sequences with length 0, skip or warn
+        if X.shape[0] == 0:
+            print(f"Warning: client file {f} has 0 sequences; skipping.")
+            continue
+        clients.append((X, Y))
+    if len(clients) == 0:
+        raise ValueError("No valid client npz datasets found in " + folder)
+    return clients
