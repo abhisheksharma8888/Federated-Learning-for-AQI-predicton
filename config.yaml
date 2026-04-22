@@ -9,5 +9,6 @@ sparsify_percent: 0.05
 seq_len: 24
 n_series_per_client: 300
 device: cpu
+
 use_real: false
 real_data_folder: data/clients_npz
